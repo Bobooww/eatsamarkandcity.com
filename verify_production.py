@@ -6,7 +6,7 @@ import re
 
 ROOT = Path(__file__).resolve().parent
 HTML_FILES = [ROOT / "index.html", ROOT / "menu/index.html", ROOT / "visit/index.html", ROOT / "404.html"]
-JS_FILE = ROOT / "assets/index-BBkAzn2w.js"
+JS_FILE = ROOT / "assets/index-3b98b2f3.js"
 
 
 BANNED = re.compile(
